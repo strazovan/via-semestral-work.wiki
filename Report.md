@@ -1,4 +1,7 @@
 # Report vývoje
+## 24. 11. 2021
+Implementace přihlašování přes google.
+
 ## 18. 11. 2021
 Začátek implementace konektoru na file storage api. Vytvoření účtu na GoFile, začátek testování API pomocí postmana pro pozdější implementaci.
 
