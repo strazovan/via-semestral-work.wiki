@@ -1,4 +1,8 @@
 # Report vývoje
+
+## 25. 11. 2021
+Implementace DAO pro uživatelská data a informace o jejich FS.
+
 ## 24. 11. 2021
 Implementace přihlašování přes google. Přidání dependencí a napojení na mongodb, vytvoření datového modelu.
 
