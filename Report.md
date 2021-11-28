@@ -1,4 +1,6 @@
 # Report vývoje
+## 28. 11. 2021
+Implementace endpointů pro práci se soubory.
 
 ## 25. 11. 2021
 Implementace DAO pro uživatelská data a informace o jejich FS.
