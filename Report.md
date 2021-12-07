@@ -1,4 +1,7 @@
 # Report vývoje
+## 5. 12. 2021
+Konektor na VirusTotal API.
+
 ## 28. 11. 2021
 Implementace endpointů pro práci se soubory.
 
