@@ -1,7 +1,7 @@
 # Report vývoje
 ## 8. 12. 2021
 Vytvoření frontedové části projektu, přidání komponentové knihovny a tvorba layout aplikace.
-Login a načtení základních uživatelských dat.
+Login a načtení základních uživatelských dat. Uložení tokenu z frontendu.
 
 ## 5. 12. 2021
 Konektor na VirusTotal API.
