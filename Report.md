@@ -1,4 +1,7 @@
 # Report vývoje
+## 9. 12. 2021
+Implementace vytváření nové složky a nahrávání souborů z frontendu.
+
 ## 8. 12. 2021
 Vytvoření frontedové části projektu, přidání komponentové knihovny a tvorba layout aplikace.
 Login a načtení základních uživatelských dat. Uložení tokenu z frontendu a nástřel zobrazení souborů (seznam je z backendu, graficky se jedná spíše o nástřel).
