@@ -1,4 +1,7 @@
 # Report vývoje
+## 10. 12. 2021
+Práce na vzhledu frontendu, indikace komunikace s backendem.
+
 ## 9. 12. 2021
 Implementace vytváření nové složky a nahrávání souborů z frontendu.
 
