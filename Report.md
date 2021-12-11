@@ -1,4 +1,7 @@
 # Report vývoje
+## 11. 12. 2021
+Stažení souboru, úprava mechanismu antivirové kontroly, práce na vizuálu. Vytvoření základních uživatelských dat při prvním přihlášení.
+
 ## 10. 12. 2021
 Práce na vzhledu frontendu, indikace komunikace s backendem.
 
