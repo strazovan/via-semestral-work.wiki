@@ -1,4 +1,7 @@
 # Report vývoje
+## 5. 1. 2022
+Příprava prostředí, dockeru a deploy.
+
 ## 11. 12. 2021
 Stažení souboru, úprava mechanismu antivirové kontroly, práce na vizuálu. Vytvoření základních uživatelských dat při prvním přihlášení.
 
